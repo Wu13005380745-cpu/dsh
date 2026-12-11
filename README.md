@@ -1,4 +1,4 @@
-# dsh
+# dsh😂
 
 Verification repository for the local dsh-superagent deployment (Windows).
 
